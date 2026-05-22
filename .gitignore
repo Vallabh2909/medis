@@ -1,0 +1,42 @@
+# ─── Build output ──────────────────────────────────────────────────
+build/
+bin/
+out/
+
+# ─── C++ compilation artifacts ─────────────────────────────────────
+*.o
+*.d
+*.slo
+*.lo
+*.obj
+*.gch
+*.pch
+
+# ─── Compiled libraries ────────────────────────────────────────────
+*.so
+*.dylib
+*.dll
+*.lai
+*.la
+*.a
+*.lib
+
+# ─── Executables ───────────────────────────────────────────────────
+*.exe
+*.out
+*.app
+
+# ─── AOF / persistence files (future) ─────────────────────────────
+*.aof
+*.rdb
+
+# ─── Node.js client ────────────────────────────────────────────────
+client/node_modules/
+client/dist/
+
+# ─── IDE / editor files ────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+compile_commands.json
